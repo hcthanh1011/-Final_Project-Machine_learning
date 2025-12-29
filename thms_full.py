@@ -1,15 +1,11 @@
 # ============================================================
-# THMS Q1-Grade Reproducible Pipeline (Google Colab)
-# - NO access to original/raw dataset required (uses provided CSV)
-# - Avoids pseudo-participant claims; uses condition-blocked evaluation
-# - Provides: repeated CV + OOF pooling, DeLong paired AUC test,
+# - Main :    repeated CV + OOF pooling, DeLong paired AUC test,
 #             calibration (none/platt/isotonic), ablation,
 #             cross-fitted residual sufficiency (properly out-of-sample),
 #             subgroup stress tests, conformal prediction,
 #             robustness (structured perturbations)
 # ============================================================
 
-# If running in Colab, uncomment:
 # !pip -q install numpy pandas scikit-learn scipy matplotlib tqdm
 
 import os
