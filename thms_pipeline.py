@@ -1,5 +1,5 @@
 # ============================================================
-# ✅ MAIN (recommended for paper):
+#    MAIN :
 #   - Repeated Stratified CV (uncertainty) for LR(isotonic), RF(isotonic)
 #   - Condition-blocked CV (deployment shift) for LR(isotonic), RF(isotonic)
 #   - Ablation (LR): Geometry-only / Visibility-only / Combined
@@ -10,7 +10,7 @@
 #   - Cross-fitted residual sufficiency test
 #   - CMI-lite
 #
-# ✅ PAPER OUTPUTS:
+#    PAPER OUTPUTS:
 #   - CSVs under ./outputs
 #   - LaTeX tables under ./outputs/tables_IEEE.tex (ready to paste)
 # ============================================================
